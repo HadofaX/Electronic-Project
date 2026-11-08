@@ -39,14 +39,10 @@ The project is completed and working successfully. I also recorded a video showi
 
 ## Future Improvements
 
-There are still some things I could improve in the future, such as the physical design of the vault and adding more puzzles to make the project more challenging.
-
-
-## Future Improvements
-
 * Improve the vault's physical enclosure.
 * Add additional authentication methods.
 * Expand the puzzle system with more challenge levels.
+
 
 ## 👨‍💻 Author
 
