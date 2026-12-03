@@ -46,6 +46,10 @@ Move your left hand to select a note (C4–C5). Move your right hand within 15 c
 
 Arduino (C++) · Python · Tkinter · NumPy · FFT · Serial communication
 
+## 📸 Project Overview
+
+![AirBeat Project](image/preview.jpg)
+
 ## 🎬 Project Demonstration
 
 [![AirBeat demonstration video](demo/preview.jpg)](https://raw.githubusercontent.com/HadofaX/Electronic-Project/main/AirBeat/demo/AirBeat.mp4)
