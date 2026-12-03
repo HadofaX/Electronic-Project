@@ -1,0 +1,24 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local builds and recordings
+/recordings/
+/.airbeat-build/
+/dist/
+/build/
+*.wav
+!assets/samples/**/*.wav
+
+# Local settings and editor / OS files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

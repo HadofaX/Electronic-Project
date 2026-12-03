@@ -1,0 +1,39 @@
+name: AirBeat checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install and verify the Windows app
+        shell: cmd
+        run: setup_windows.bat --no-pause
+      - name: Run audio, gesture and serial tests
+        shell: cmd
+        run: .venv\Scripts\python.exe -m unittest discover -s tests -v
+
+  firmware:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.6.0'
+      - name: Test firmware frame handling
+        run: |
+          c++ -std=c++11 -Wall -Wextra -Werror tests/matrix_frames_test.cpp -o "$RUNNER_TEMP/matrix-frames"
+          "$RUNNER_TEMP/matrix-frames"
+      - name: Compile for the Arduino Uno
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr@1.8.8
+          arduino-cli compile --warnings all --fqbn arduino:avr:uno firmware/AirBeat
+
