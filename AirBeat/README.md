@@ -19,7 +19,7 @@ The left hand selects a musical note, while the right hand triggers it. A 6×6 L
 - 1088BS 8×8 LED matrix (centered 6×6 active area)
 - 6 × 1 kΩ resistors and jumper wires
 
-| Connection | Arduino pins |
+| Connection | Arduino pins 
 | --- | --- |
 | Left sensor TRIG / ECHO | D4 / D5 |
 | Right sensor TRIG / ECHO | D6 / D7 |
@@ -53,8 +53,6 @@ Arduino (C++) · Python · Tkinter · NumPy · FFT · Serial communication
 - [Changelog](CHANGELOG.md)
 - [Audio credits and third-party licenses](THIRD_PARTY_NOTICES.md)
 
-## Author
+
 
 **Hudaifa Alqatrawi** — Computer Engineering Student
-
-Copyright © 2026 Hudaifa Alqatrawi. Source and documentation retain the author's copyright. Bundled recordings are separately dedicated under CC0 1.0; see the third-party notices.
