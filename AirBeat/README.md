@@ -48,7 +48,9 @@ Arduino (C++) · Python · Tkinter · NumPy · FFT · Serial communication
 
 ## 🎬 Project Demonstration
 
-[Watch AirBeat in Action](demo/AirBeat.mp4)
+[![AirBeat demonstration video](demo/preview.jpg)](https://raw.githubusercontent.com/HadofaX/Electronic-Project/main/AirBeat/demo/AirBeat.mp4)
+
+[▶ Watch or download the demonstration (MP4)](https://raw.githubusercontent.com/HadofaX/Electronic-Project/main/AirBeat/demo/AirBeat.mp4)
 
 ## Documentation
 
